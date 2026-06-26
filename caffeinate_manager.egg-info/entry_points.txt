@@ -1,0 +1,2 @@
+[console_scripts]
+caffeinate-manager = caffeinate_manager:main

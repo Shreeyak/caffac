@@ -1,0 +1,7 @@
+caffeinate_manager.py
+pyproject.toml
+caffeinate_manager.egg-info/PKG-INFO
+caffeinate_manager.egg-info/SOURCES.txt
+caffeinate_manager.egg-info/dependency_links.txt
+caffeinate_manager.egg-info/entry_points.txt
+caffeinate_manager.egg-info/top_level.txt
