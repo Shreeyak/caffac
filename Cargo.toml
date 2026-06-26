@@ -1,0 +1,19 @@
+[package]
+name = "caffac"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "caffac"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+nix = { version = "0.29", features = ["signal", "process"] }
+humantime = "2"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3"
