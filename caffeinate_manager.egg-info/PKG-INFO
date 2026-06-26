@@ -1,5 +1,0 @@
-Metadata-Version: 2.4
-Name: caffeinate-manager
-Version: 0.1.0
-Summary: Coordinate a single caffeinate process across multiple Claude Code sessions
-Requires-Python: >=3.9
